@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+pydantic
+sqlalchemy>=2.0.0
+alembic
+psycopg2-binary
+email-validator
+httpx
+youtube-transcript-api
+faiss-cpu
+reportlab
+python-docx
+

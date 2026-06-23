@@ -1,0 +1,52 @@
+# Node/React dependencies and builds
+node_modules/
+dist/
+/frontend/dist/
+/frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python virtual environment and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment files and credentials
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE configurations
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Large binaries (FFmpeg, FFprobe)
+/backend/bin/ffmpeg.exe
+/backend/bin/ffprobe.exe
+/backend/bin/
+
+# Temporary data, audio tracks and reports
+/backend/data/
+/backend/reports/*.pdf
+/backend/reports/*.docx
